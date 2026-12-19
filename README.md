@@ -1,16 +1,17 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:0EA5E9,100:082f49&height=165&section=header&text=Panth%20Shah&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=ECE%20Undergrad%20%C2%B7%20Web%20%26%20Systems%20Builder&descSize=16&descAlignY=62" alt="Panth Shah" width="100%" />
-  <br />
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=18&pause=1300&color=0EA5E9&center=true&vCenter=true&width=720&lines=Panth%20Shah%20%E2%80%94%20ECE%20Undergrad%20%C2%B7%20Web%20%26%20Systems%20Builder;Nirma%20University%20%C2%B7%20India;Turning%20engineering%20concepts%20into%20interactive%20software%2C%20simulations%2C%20and%20practical%20tools." alt="Headline" />
+  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Panth Shah" width="100%" />
+  <br /><br />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=18&pause=1300&color=1F883D&center=true&vCenter=true&width=720&lines=Panth%20Shah%20-%20ECE%20Undergrad%20%C2%B7%20Web%20%26%20Systems%20Builder;Nirma%20University%20%7C%20India;Somewhere%20between%20what%20is%20and%20what%20could%20be.A%20curious%20mind%20navigating%20an%20infinite%20universe%20of%20ideas." alt="Headline" />
   <br />
   <samp>India · Nirma University</samp>
   <br /><br />
   <a href="https://www.linkedin.com/in/panth-shah-445144389" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:panthshah2007@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <br />
+  <br /><br />
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" height="2" alt="" />
 </div>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=PanthShah2007&label=Profile%20views&color=0EA5E9&style=flat-square" alt="Profile views" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=PanthShah2007&label=Profile%20views&color=1F883D&style=flat-square" alt="Profile views" /></p>
 
 ## About Me
 
@@ -41,12 +42,12 @@ Open to: Hackathons, open-source collaboration, and engineering internships
 
 **Frameworks & Libraries**
 <p>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs&theme=dark" alt="Frameworks & Libraries" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,fastapi&theme=dark" alt="Frameworks & Libraries" /></a>
 </p>
 
 **Tools & Databases**
 <p>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools & Databases" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,linux,sqlite,mongodb,vscode&theme=dark" alt="Tools & Databases" /></a>
 </p>
 
 ## Featured Projects
@@ -58,6 +59,7 @@ Open to: Hackathons, open-source collaboration, and engineering internships
 | **Type Dash** | Type Dash is a modern and interactive typing speed test web application that helps users improve their typing skills through real-time WPM, accuracy, and performance tracking. Built with HTML, CSS, and JavaScript, it provides a clean UI, instant feedback, and an engaging typing experience for learners, students, and professionals. | `HTML` | [Live Demo ↗](https://type-dash-ten.vercel.app) · [Code](https://github.com/PanthShah2007/Type-Dash) |
 | **Palm Peaks Game ** | A browser-based hill climbing game controlled entirely by hand gestures using MediaPipe Hand Tracking, HTML5 Canvas, CSS, and JavaScript. Accelerate with an open palm, brake with a fist, collect coins, manage fuel, and conquer challenging terrain. | `HTML` | [Live Demo ↗](https://palm-peaks-game.vercel.app) · [Code](https://github.com/PanthShah2007/Palm-Peaks-Game-) |
 | **Eco Score** | EcoScore is a web application that helps users measure their environmental impact through a personalized sustainability score. Analyze your daily habits, estimate your carbon footprint, and receive actionable recommendations to live a greener lifestyle. Track your progress with interactive dashboards and build eco-friendly habits over time. | `HTML` | [Live Demo ↗](https://eco-score-bice.vercel.app) · [Code](https://github.com/PanthShah2007/Eco-Score) |
+| **TRIDAR** | TRIDAR is a student-led engineering project exploring drone-based structural inspection through LiDAR, RGB imaging, thermal sensing, and synchronized data processing to support smarter infrastructure monitoring. | `TypeScript, React` | [Live Demo ↗](https://tridar-self.vercel.app/) · [Code](https://github.com/PanthShah2007/New-Projec) |
 
 ## GitHub Activity & Stats
 
