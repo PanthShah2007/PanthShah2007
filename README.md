@@ -1,196 +1,86 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:0EA5E9,100:082f49&height=165&section=header&text=Panth%20Shah&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=ECE%20Undergrad%20%C2%B7%20Web%20%26%20Systems%20Builder&descSize=16&descAlignY=62" alt="Panth Shah" width="100%" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=18&pause=1300&color=0EA5E9&center=true&vCenter=true&width=720&lines=Panth%20Shah%20%E2%80%94%20ECE%20Undergrad%20%C2%B7%20Web%20%26%20Systems%20Builder;Nirma%20University%20%C2%B7%20India;Turning%20engineering%20concepts%20into%20interactive%20software%2C%20simulations%2C%20and%20practical%20tools." alt="Headline" />
+  <br />
+  <samp>India · Nirma University</samp>
+  <br /><br />
+  <a href="https://www.linkedin.com/in/panth-shah-445144389" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:panthshah2007@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <br />
+</div>
 
-<!-- ==================== HEADER ==================== -->
+<p align="center"><img src="https://komarev.com/ghpvc/?username=PanthShah2007&label=Profile%20views&color=0EA5E9&style=flat-square" alt="Profile views" /></p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:06b6d4&height=200&section=header&text=Panth%20Shah&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Ideas%20Into%20Code&descAlignY=60&descSize=18" width="100%" alt="Panth Shah profile banner"/>
-</p>
-
-<!-- ==================== TYPING ANIMATION ==================== -->
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=700&lines=ECE+Student+%40+Nirma+University;Developer+%7C+Problem+Solver;Exploring+Web+Development+%26+AI;DSA+%7C+Open+Source+%7C+Innovation" alt="Typing animation"/>
-</p>
-
-<!-- ==================== SOCIAL LINKS ==================== -->
-
-<p align="center">
-  <a href="https://github.com/PanthShah2007">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/panth-shah-445144389">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:panthshah2007@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
----
-
-<!-- ==================== ABOUT ME ==================== -->
-
-## 💫 About Me
+## About Me
 
 ```text
-Name       : Panth Shah
-Education  : Electronics & Communication Engineering
-University : Nirma University
-Interests  : Software Development, DSA, AI & Open Source
-Mindset    : Learn → Build → Improve → Repeat
+$ whoami
+Panth Shah — ECE Undergrad · Web & Systems Builder
+Hi, I’m Panth Shah 
+an ECE student at Nirma University
+Interested in app development, web development, and AI.
+
+$ cat focus.txt
+Currently building: TRIDAR (drone-based LiDAR, RGB & thermal structural inspection) and interactive visualizers
+Core focus: Data Structures & Algorithms, Web Development, App Development, and Applied AI
+Domain work: Interactive ECE tools — digital logic, semiconductors, modulation waves, and oscillators
+Open to: Hackathons, open-source collaboration, and engineering internships
 ```
 
-- 💻 Building interactive projects and practical software solutions.
-- 🧠 Practising Data Structures and Algorithms.
-- 🌱 Exploring web development, AI, and software engineering.
-- 🤝 Interested in open-source collaboration and community projects.
-- 🚀 Always learning something new and turning ideas into code.
+### Core Foundations
+
+**Data Structures** · **Algorithms** · **OOP** · **Digital Logic** · **Signals & Modulation**
+
+## Technical Toolkit
+
+**Languages**
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cpp,c,ts,js,html,css&theme=dark" alt="Languages" /></a>
+</p>
+
+**Tools & Databases**
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools & Databases" /></a>
+</p>
+
+## Featured Projects
+
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **TRIDAR** | TRIDAR is a student-led engineering project exploring drone-based structural inspection through LiDAR, RGB imaging, thermal sensing, and synchronized data processing to support smarter infrastructure monitoring. | `TypeScript, React` | [Live Demo ↗](https://tridar-self.vercel.app/) · [Code](https://github.com/PanthShah2007/new-project) |
+| **DS PlayGround Pro** | DS Playground Pro is an advanced interactive platform for visualizing Data Structures with real-time operations, smooth animations, complexity insights, and a modern UI to make learning DSA engaging and intuitive. | `JavaScript` | [Live Demo ↗](https://ds-play-ground-pro.vercel.app) · [Code](https://github.com/PanthShah2007/DS-PlayGround-Pro) |
+| **Algo Race Arena** | Algorithm Race Arena is an interactive visualization platform where classic algorithms compete side by side. Compare their execution speed, memory usage, comparisons, and step-by-step animations to understand performance and algorithmic behavior in real time. | `JavaScript` | [Live Demo ↗](https://algo-race-arena.vercel.app) · [Code](https://github.com/PanthShah2007/Algo-Race-Arena) |
+| **Palm Peaks Game ** | A browser-based hill climbing game controlled entirely by hand gestures using MediaPipe Hand Tracking, HTML5 Canvas, CSS, and JavaScript. Accelerate with an open palm, brake with a fist, collect coins, manage fuel, and conquer challenging terrain. | `HTML` | [Live Demo ↗](https://palm-peaks-game.vercel.app) · [Code](https://github.com/PanthShah2007/Palm-Peaks-Game-) |
+| **Eco Score** | EcoScore is a web application that helps users measure their environmental impact through a personalized sustainability score. Analyze your daily habits, estimate your carbon footprint, and receive actionable recommendations to live a greener lifestyle. Track your progress with interactive dashboards and build eco-friendly habits over time. | `HTML` | [Live Demo ↗](https://eco-score-bice.vercel.app) · [Code](https://github.com/PanthShah2007/Eco-Score) |
+
+## GitHub Activity & Stats
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=PanthShah2007&theme=onedark&no-frame=false&margin-w=6&row=1" alt="Panth Shah's GitHub Trophies" width="95%" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PanthShah2007&theme=github-compact&hide_border=false" alt="Panth Shah's Contribution Graph" width="95%" />
+</div>
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PanthShah2007&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=false" alt="Panth Shah's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PanthShah2007&layout=normal&theme=tokyonight&hide_border=false&langs_count=6" alt="Panth Shah's Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=PanthShah2007&theme=tokyonight&hide_border=false" alt="Panth Shah's GitHub Streak" />
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PanthShah2007/PanthShah2007/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PanthShah2007/PanthShah2007/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/PanthShah2007/PanthShah2007/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,html,css,js,git,github,vscode&theme=dark" alt="Technology stack icons"/>
-</p>
-
----
-
-<!-- ==================== FEATURED PROJECTS ==================== -->
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🎮 DS-PlayGround-Pro</h3>
-      <p align="center">
-        Interactive playground for exploring data structures and algorithms.
-      </p>
-      <p align="center">
-        <a href="https://panthshah2007.github.io/DS-PlayGround-Pro/">
-          <strong>Live Demo ↗</strong>
-        </a>
-        &nbsp;|&nbsp;
-        <a href="https://github.com/PanthShah2007/DS-PlayGround-Pro">
-          <strong>Source Code ↗</strong>
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">⌨️ Type-Dash</h3>
-      <p align="center">
-        A typing practice project focused on speed and accuracy.
-      </p>
-      <p align="center">
-        <a href="https://github.com/PanthShah2007/Type-Dash">
-          <strong>Explore Repository ↗</strong>
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🌱 Eco-Score</h3>
-      <p align="center">
-        A project exploring environmental impact through an interactive web experience.
-      </p>
-      <p align="center">
-        <a href="https://github.com/PanthShah2007/Eco-Score">
-          <strong>Explore Repository ↗</strong>
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🔬 Virtual-Lab</h3>
-      <p align="center">
-        An engineering-focused project for interactive learning.
-      </p>
-      <p align="center">
-        <a href="https://github.com/PanthShah2007/Virtual-Lab">
-          <strong>Explore Repository ↗</strong>
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  ✨ Explore more projects on my
-  <a href="https://github.com/PanthShah2007?tab=repositories">GitHub repositories page</a>.
-</p>
-
----
-
-<!-- ==================== GITHUB STATISTICS ==================== -->
-
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=PanthShah2007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-    alt="Panth's GitHub statistics"
-    height="180"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=PanthShah2007&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    alt="Most-used programming languages"
-    height="180"
-  />
-</p>
-
-
----
-
-<!-- ==================== CONTRIBUTION STREAK ==================== -->
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=PanthShah2007&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</p>
-
----
-
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
-
-
-## 🐍 My GitHub Contribution Snake
-
-## 🐍 My Contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/PanthShah2007/PanthShah2007/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="100%" />
-</p>
----
-
-<!-- ==================== CONNECT ==================== -->
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/PanthShah2007">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/panth-shah-445144389">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:panthshah2007@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
-<p align="center">
-  <i>"Great things are built one commit at a time."</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:06b6d4&height=100&section=footer" width="100%" alt="Profile footer"/>
-</p>
+<p align="center"><em>"Great things are built one commit at a time."</em></p>
