@@ -39,6 +39,11 @@ Open to: Hackathons, open-source collaboration, and engineering internships
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cpp,c,ts,js,html,css&theme=dark" alt="Languages" /></a>
 </p>
 
+**Frameworks & Libraries**
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs&theme=dark" alt="Frameworks & Libraries" /></a>
+</p>
+
 **Tools & Databases**
 <p>
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools & Databases" /></a>
@@ -48,20 +53,20 @@ Open to: Hackathons, open-source collaboration, and engineering internships
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **TRIDAR** | TRIDAR is a student-led engineering project exploring drone-based structural inspection through LiDAR, RGB imaging, thermal sensing, and synchronized data processing to support smarter infrastructure monitoring. | `TypeScript, React` | [Live Demo ↗](https://tridar-self.vercel.app/) · [Code](https://github.com/PanthShah2007/new-project) |
-| **DS PlayGround Pro** | DS Playground Pro is an advanced interactive platform for visualizing Data Structures with real-time operations, smooth animations, complexity insights, and a modern UI to make learning DSA engaging and intuitive. | `JavaScript` | [Live Demo ↗](https://ds-play-ground-pro.vercel.app) · [Code](https://github.com/PanthShah2007/DS-PlayGround-Pro) |
 | **Algo Race Arena** | Algorithm Race Arena is an interactive visualization platform where classic algorithms compete side by side. Compare their execution speed, memory usage, comparisons, and step-by-step animations to understand performance and algorithmic behavior in real time. | `JavaScript` | [Live Demo ↗](https://algo-race-arena.vercel.app) · [Code](https://github.com/PanthShah2007/Algo-Race-Arena) |
+| **DS PlayGround Pro** | DS Playground Pro is an advanced interactive platform for visualizing Data Structures with real-time operations, smooth animations, complexity insights, and a modern UI to make learning DSA engaging and intuitive. | `JavaScript` | [Live Demo ↗](https://ds-play-ground-pro.vercel.app) · [Code](https://github.com/PanthShah2007/DS-PlayGround-Pro) |
+| **Type Dash** | Type Dash is a modern and interactive typing speed test web application that helps users improve their typing skills through real-time WPM, accuracy, and performance tracking. Built with HTML, CSS, and JavaScript, it provides a clean UI, instant feedback, and an engaging typing experience for learners, students, and professionals. | `HTML` | [Live Demo ↗](https://type-dash-ten.vercel.app) · [Code](https://github.com/PanthShah2007/Type-Dash) |
 | **Palm Peaks Game ** | A browser-based hill climbing game controlled entirely by hand gestures using MediaPipe Hand Tracking, HTML5 Canvas, CSS, and JavaScript. Accelerate with an open palm, brake with a fist, collect coins, manage fuel, and conquer challenging terrain. | `HTML` | [Live Demo ↗](https://palm-peaks-game.vercel.app) · [Code](https://github.com/PanthShah2007/Palm-Peaks-Game-) |
 | **Eco Score** | EcoScore is a web application that helps users measure their environmental impact through a personalized sustainability score. Analyze your daily habits, estimate your carbon footprint, and receive actionable recommendations to live a greener lifestyle. Track your progress with interactive dashboards and build eco-friendly habits over time. | `HTML` | [Live Demo ↗](https://eco-score-bice.vercel.app) · [Code](https://github.com/PanthShah2007/Eco-Score) |
 
 ## GitHub Activity & Stats
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=PanthShah2007&theme=onedark&no-frame=false&margin-w=6&row=1" alt="Panth Shah's GitHub Trophies" width="95%" />
+  <img src="https://github-trophies.devomb.com/?username=PanthShah2007&theme=tokyonight&no-frame=false&margin-w=6&row=1&rank=-?" alt="Panth Shah's GitHub Trophies" width="95%" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PanthShah2007&theme=github-compact&hide_border=false" alt="Panth Shah's Contribution Graph" width="95%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PanthShah2007&theme=tokyonight" alt="Panth Shah's GitHub Activity Summary" width="95%" />
 </div>
 
 <div align="center">
